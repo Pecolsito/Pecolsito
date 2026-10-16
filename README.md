@@ -10,7 +10,6 @@
 
 ### About Me
 
-- Currently studying my second year in Multi-platform Application Development (DAM).
 - I like working on both frontend and backend to build complete and functional applications.
 - I’m especially interested in native Android development.
 - I enjoy learning by building projects and refining how I structure code.
