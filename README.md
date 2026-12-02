@@ -1,51 +1,133 @@
-# Hi, I'm Samuel 👋
+<h1 align="center">Samuel Rascón</h1>
 
-**Junior Developer · Python · Big Data & AI** — based in Madrid, Spain.
+<p align="center"><b>Junior Developer · Python · Big Data &amp; AI</b><br>Madrid, Spain</p>
 
-I hold a Higher Technician degree in **Multiplatform App Development (DAM)** and I'm currently doing a
-**Master's in Big Data & Artificial Intelligence** at the Cámara de Comercio de Madrid. I also completed the
-**42 Madrid Piscina** (C and Shell on Linux, peer-to-peer learning).
+---
 
-- 🤖 Right now I'm working with **LLM APIs, tool calling, agents and memory** (OpenAI, Anthropic, Gemini, LangChain)
-- 🗄️ Databases: **SQL (MySQL)** and **NoSQL (MongoDB)**
-- ⚙️ I love **automating things with Python**: data pipelines, video generation with Pillow + FFmpeg, scripts
-- 🎮 Internship as a **mobile game developer in Unity (C#)** in an agile team
-- 🔐 Short internship in **cybersecurity** (monitoring and vulnerability analysis)
-- 💼 **Open to junior roles** in development, data or AI — remote or hybrid in Madrid
+<img src="./assets/Reshiram_Zekrom_banner_N.jpg" alt="" width="30%" align="right">
 
-## 🛠️ Tech stack
+### About me
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+- Higher Technician in Multiplatform App Development (DAM), now studying a Master's in Big Data & AI at the Cámara de Comercio de Madrid.
+- Completed the 42 Madrid Piscina: C and Shell on Linux, peer-to-peer learning.
+- Currently working with LLM APIs, tool calling, agents and memory.
+- I enjoy automating things with Python: data pipelines, scripts and video generation.
+- Internship as a mobile game developer in Unity (C#) in an agile team.
+- Open to junior roles in development, data or AI, remote or hybrid in Madrid.
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?logo=langchain&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-000000?logo=unity&logoColor=white)
-![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?logo=ffmpeg&logoColor=white)
+### Featured project
 
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?logo=jira&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?logo=powershell&logoColor=white)
+**[LLM Agents Lab](https://github.com/Pecolsito/llm-agents-lab)**: three LLM providers compared on cost, latency and quality; structured outputs, tool calling, agents built from scratch and with LangChain, and conversation memory with LangGraph.
 
-## 📌 Featured project
+<br clear="right">
 
-**[LLM Agents Lab](https://github.com/Pecolsito/llm-agents-lab)**: three LLM providers compared on cost, latency
-and quality; structured outputs, tool calling, agents built from scratch and with LangChain, and conversation
-memory with LangGraph.
+---
 
-## 📫 Contact
+### Tech stack
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samuel-rasc%C3%B3n-6065a9341/)
-[![Email](https://img.shields.io/badge/Email-EA4335?logo=gmail&logoColor=white)](mailto:samuelrascon33@gmail.com)
+<h6 align="center">LANGUAGES</h6>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/python/FFFFFF">
+    <img alt="Python" title="Python" width="42" src="https://cdn.simpleicons.org/python/000000">
+  </picture>&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/java_white.svg">
+    <img alt="Java" title="Java" width="42" src="./assets/java_black.svg">
+  </picture>&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/kotlin/FFFFFF">
+    <img alt="Kotlin" title="Kotlin" width="42" src="https://cdn.simpleicons.org/kotlin/000000">
+  </picture>&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/dotnet/FFFFFF">
+    <img alt="C#" title="C#" width="42" src="https://cdn.simpleicons.org/dotnet/000000">
+  </picture>&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/c/FFFFFF">
+    <img alt="C" title="C" width="42" src="https://cdn.simpleicons.org/c/000000">
+  </picture>&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/javascript/FFFFFF">
+    <img alt="JavaScript" title="JavaScript" width="42" src="https://cdn.simpleicons.org/javascript/000000">
+  </picture>&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/html5/FFFFFF">
+    <img alt="HTML5" title="HTML5" width="42" src="https://cdn.simpleicons.org/html5/000000">
+  </picture>&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/css3_white.svg">
+    <img alt="CSS3" title="CSS3" width="42" src="./assets/css3_black.svg">
+  </picture>&nbsp;
+</p>
 
-🇪🇸 Spanish (native) · 🇬🇧 English (B2)
+<h6 align="center">DATA &amp; AI</h6>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/mysql/FFFFFF">
+    <img alt="MySQL" title="MySQL" width="42" src="https://cdn.simpleicons.org/mysql/000000">
+  </picture>&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/mongodb/FFFFFF">
+    <img alt="MongoDB" title="MongoDB" width="42" src="https://cdn.simpleicons.org/mongodb/000000">
+  </picture>&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/sqlite/FFFFFF">
+    <img alt="SQLite" title="SQLite" width="42" src="https://cdn.simpleicons.org/sqlite/000000">
+  </picture>&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/langchain/FFFFFF">
+    <img alt="LangChain" title="LangChain" width="42" src="https://cdn.simpleicons.org/langchain/000000">
+  </picture>&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/anthropic/FFFFFF">
+    <img alt="Anthropic API" title="Anthropic API" width="42" src="https://cdn.simpleicons.org/anthropic/000000">
+  </picture>&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/googlegemini/FFFFFF">
+    <img alt="Gemini API" title="Gemini API" width="42" src="https://cdn.simpleicons.org/googlegemini/000000">
+  </picture>&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/ffmpeg/FFFFFF">
+    <img alt="FFmpeg" title="FFmpeg" width="42" src="https://cdn.simpleicons.org/ffmpeg/000000">
+  </picture>&nbsp;
+</p>
+
+<h6 align="center">TOOLS</h6>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/git/FFFFFF">
+    <img alt="Git" title="Git" width="42" src="https://cdn.simpleicons.org/git/000000">
+  </picture>&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/FFFFFF">
+    <img alt="GitHub" title="GitHub" width="42" src="https://cdn.simpleicons.org/github/000000">
+  </picture>&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/linux/FFFFFF">
+    <img alt="Linux" title="Linux" width="42" src="https://cdn.simpleicons.org/linux/000000">
+  </picture>&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/unity/FFFFFF">
+    <img alt="Unity" title="Unity" width="42" src="https://cdn.simpleicons.org/unity/000000">
+  </picture>&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/androidstudio/FFFFFF">
+    <img alt="Android Studio" title="Android Studio" width="42" src="https://cdn.simpleicons.org/androidstudio/000000">
+  </picture>&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/jira/FFFFFF">
+    <img alt="Jira" title="Jira" width="42" src="https://cdn.simpleicons.org/jira/000000">
+  </picture>&nbsp;
+</p>
+
+---
+
+<img src="./assets/Reshiram_Zekrom_banner.jpg" alt="" width="100%">
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/samuel-rasc%C3%B3n-6065a9341/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:samuelrascon33@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
+
+<p align="center">Spanish (native) · English (B2)</p>
