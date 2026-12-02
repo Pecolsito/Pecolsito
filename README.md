@@ -1,4 +1,9 @@
-<h1 align="center">Samuel Rascón</h1>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+    <img alt="Samuel Rascón · Junior Developer · Python · Big Data & AI" src="./assets/header-light.svg" width="100%">
+  </picture>
+</p>
 
 <p align="center">
   <picture>
@@ -7,7 +12,7 @@
   </picture>
 </p>
 
-<img src="./assets/Reshiram_Zekrom_banner_N.jpg" alt="" width="41%" align="right">
+<img src="./assets/Reshiram_Zekrom_banner_N.jpg" alt="" width="36%" align="right">
 
 ### About me
 
@@ -16,6 +21,8 @@
 - **Right now:** LLM APIs, agents and automation with Python
 - **Looking for:** junior roles in dev, data or AI · remote / hybrid in Madrid
 - **Languages:** Spanish (native) · English (B2)
+
+---
 
 ### Tech stack
 
@@ -84,6 +91,12 @@
   </picture>&nbsp;
 </p>
 
+<br clear="right">
+
+---
+
+<h3 align="center">42 Madrid Piscine</h3>
+
 <p align="center">
   <a href="https://github.com/Pecolsito/42-piscine">
     <picture>
@@ -93,9 +106,13 @@
   </a>
 </p>
 
-<br clear="right">
+<br>
 
 <img src="./assets/Reshiram_Zekrom_banner.jpg" alt="" width="100%">
+
+---
+
+<h3 align="center">Contact</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/samuel-rasc%C3%B3n-6065a9341/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
