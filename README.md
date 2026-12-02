@@ -1,13 +1,21 @@
 <h1 align="center">Samuel Rascón</h1>
-<p align="center"><b>Junior Developer · Python · Big Data &amp; AI</b> · Madrid</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=18&duration=3000&pause=900&center=true&vCenter=true&width=520&height=34&lines=Python+%C2%B7+Big+Data+%C2%B7+AI;LLM+APIs+%C2%B7+Agents+%C2%B7+Automation;Open+to+junior+roles+%C2%B7+Remote+%2F+Hybrid&color=FFFFFF">
+    <img alt="Python · Big Data · AI" src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=18&duration=3000&pause=900&center=true&vCenter=true&width=520&height=34&lines=Python+%C2%B7+Big+Data+%C2%B7+AI;LLM+APIs+%C2%B7+Agents+%C2%B7+Automation;Open+to+junior+roles+%C2%B7+Remote+%2F+Hybrid&color=000000">
+  </picture>
+</p>
 
 <img src="./assets/Reshiram_Zekrom_banner_N.jpg" alt="" width="28%" align="right">
 
 ### About me
 
-- DAM graduate, now doing a **Master's in Big Data & AI** · **42 Madrid** Piscina
-- Working with **LLM APIs, agents and automation** in Python
-- Open to **junior roles** in development, data or AI (remote / hybrid)
+- **Education:** Higher Technician in Multiplatform App Development (DAM) · Master's in Big Data & AI at Cámara de Comercio de Madrid (in progress) · 42 Madrid Piscina
+- **Experience:** Mobile game developer intern (Unity, C#) at Compañía Jesuitas · Cybersecurity intern at Atalanta
+- **Right now:** LLM APIs, tool calling, agents and memory · automation with Python
+- **Looking for:** junior roles in development, data or AI · remote or hybrid in Madrid
+- **Languages:** Spanish (native) · English (B2)
 
 ### Tech stack
 
@@ -103,20 +111,6 @@
 </p>
 
 <br clear="right">
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Pecolsito&hide_border=true&background=0d1117&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=c9d1d9&dates=8b949e&stroke=30363d">
-    <img alt="GitHub streak" width="70%" src="https://streak-stats.demolab.com/?user=Pecolsito&hide_border=true&background=ffffff&ring=000000&fire=000000&currStreakNum=000000&sideNums=000000&currStreakLabel=000000&sideLabels=24292f&dates=57606a&stroke=d0d7de">
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pecolsito/Pecolsito/output/snake-dark.svg">
-    <img alt="Contribution snake" width="100%" src="https://raw.githubusercontent.com/Pecolsito/Pecolsito/output/snake-light.svg">
-  </picture>
-</p>
 
 <img src="./assets/Reshiram_Zekrom_banner.jpg" alt="" width="100%">
 
