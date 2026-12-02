@@ -112,6 +112,15 @@
 
 <br clear="right">
 
+<p align="center">
+  <a href="https://github.com/Pecolsito/42-piscine">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pecolsito/42-piscine/main/assets/piscine-dark.svg">
+      <img alt="42 Madrid Piscine" width="420" src="https://raw.githubusercontent.com/Pecolsito/42-piscine/main/assets/piscine-light.svg">
+    </picture>
+  </a>
+</p>
+
 <img src="./assets/Reshiram_Zekrom_banner.jpg" alt="" width="100%">
 
 <p align="center">
