@@ -99,7 +99,7 @@
   <a href="https://github.com/Pecolsito/42-piscine">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pecolsito/42-piscine/main/assets/piscine-dark.svg">
-      <img alt="42 Madrid Piscine" width="300" src="https://raw.githubusercontent.com/Pecolsito/42-piscine/main/assets/piscine-light.svg">
+      <img alt="42 Madrid Piscine" width="460" src="https://raw.githubusercontent.com/Pecolsito/42-piscine/main/assets/piscine-light.svg">
     </picture>
   </a>
 </p>
