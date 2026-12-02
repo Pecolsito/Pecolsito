@@ -12,7 +12,7 @@
   </picture>
 </p>
 
-<img src="./assets/Reshiram_Zekrom_banner_N.jpg" alt="" width="36%" align="right">
+<img src="./assets/side.webp" alt="" width="42%" align="right">
 
 ### About me
 
@@ -91,13 +91,11 @@
   </picture>&nbsp;
 </p>
 
-<br clear="right">
-
 ---
 
-<h3 align="center">42 Madrid Piscine</h3>
+### 42 Madrid Piscine
 
-<p align="center">
+<p>
   <a href="https://github.com/Pecolsito/42-piscine">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pecolsito/42-piscine/main/assets/piscine-dark.svg">
@@ -105,8 +103,6 @@
     </picture>
   </a>
 </p>
-
-<br>
 
 <img src="./assets/Reshiram_Zekrom_banner.jpg" alt="" width="100%">
 
